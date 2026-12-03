@@ -141,6 +141,7 @@ print("Channel spacings: 0.2, 0.8, 1.6 nm")
 
 
 ## Sample Output
+<img width="920" height="1526" alt="WhatsApp Image 2026-12-03 at 1 55 16 PM" src="https://github.com/user-attachments/assets/0a14a406-bd27-46ba-95a7-bd124daa0cf7" />
 
 <img width="691" height="393" alt="image" src="https://github.com/user-attachments/assets/5a80a233-e060-48c4-add7-a89b279e41ef" />
 <img width="691" height="393" alt="image" src="https://github.com/user-attachments/assets/58a640e9-6ea5-4309-b94c-2eec55e3e423" />
